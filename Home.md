@@ -1,5 +1,9 @@
 # HTTAT
 
+## Index
+
+* [Logo Ideas](https://github.com/bob-fornal/how-to-take-a-test/wiki/Logo-Ideas)
+
 ## Documentation
 
 These are Bob's the original notes ...

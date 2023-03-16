@@ -1,4 +1,4 @@
-# HTTAT
+# Test Genius (HTTAT)
 
 ## Index
 
